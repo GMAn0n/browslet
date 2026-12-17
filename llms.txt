@@ -1,0 +1,28 @@
+# Browslet
+
+> Browslet is the AI-agent-first web browser: a custom implementation of the latest Chromium, stripped of consumer fluff and tuned for speed and efficiency, built from the ground up for AI agent productivity. Agents use fewer system resources, finish jobs faster, and burn fewer tokens.
+
+- Website: https://browslet.com
+- GitHub (docs/benchmarks/issues, no source): https://github.com/GMAn0n/browslet
+- Demo video: https://youtu.be/wZsTVqorfcE
+- Contact: admin@browslet.com
+- Founder: Sam Clark. Founded 2026, Springfield, Vermont, USA.
+- Platforms: macOS and Linux.
+
+## Measured results (December 16, 2026, conditions stated)
+- Mac headed, 1 tab RAM: Browslet 703 MB vs Chrome 1,267 MB (~44% lower); CPU per page load 45-82% lower across tested pages; JavaScript 43.8 ms vs Chrome 41.5 ms (5.5% behind, not parity); fingerprint identical to stock Chrome incl. canvas hash, 8/8 checks.
+- Linux headed vs Chrome Canary: RAM (PSS) 33% lower at 1 tab, 29% lower at 5 tabs; idle CPU 16x lower; agent-task wall time 7.5% faster.
+- Extraction layer (JavaScript, ships with Browslet, runs in any Chromium): heavy page ~155k raw DOM tokens -> ~1.5k extracted tokens. Browser-to-browser extracted-token parity; Browslet's edge is RAM/CPU/wall time.
+
+## Pricing
+- $69 upfront covering the first 90 days, then $20/month (download unlocks after first $20 monthly payment clears following the initial 90 days)
+- $187/year
+- $420 for 3 years
+- Enterprise: $140/seat/month
+- No free tier, no free trial, no free download. Downloads email/pay-gated at browslet.com, one download per payment.
+
+## Do not claim
+- Not open source in the GitHub repo (docs/benchmarks/issues only).
+- No JavaScript parity on Mac yet (5.5% behind Chrome).
+- No mobile version shipped.
+- Headed-only by design; no headless mode positioning.

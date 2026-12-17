@@ -36,6 +36,7 @@ Lower memory per lane means more agent lanes per machine.
 - **$69 upfront** covering the first 90 days, then **$20/month**
 - **$187/year**
 - **$420 for 3 years**
+- **Enterprise: $140/seat/month**
 
 No free tier, no free trial, no free download. The $69 plan's download unlocks after the first $20 monthly payment clears following the initial 90 days; annual and 3-year plans get the download after payment. One download per payment.
 

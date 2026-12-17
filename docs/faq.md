@@ -10,7 +10,7 @@ macOS and Linux builds exist today.
 No. No free tier, no free trial, no free download. Downloads are email/pay-gated at https://browslet.com, one download per payment.
 
 **What does it cost?**
-$69 upfront covering the first 90 days, then $20/month; or $187/year; or $420 for 3 years. The $69 plan's download unlocks after the first $20 monthly payment clears following the initial 90 days.
+$69 upfront covering the first 90 days, then $20/month; or $187/year; or $420 for 3 years; Enterprise $140/seat/month. The $69 plan's download unlocks after the first $20 monthly payment clears following the initial 90 days.
 
 **Is the source code open?**
 Not in this repository. This repo is documentation, benchmarks, and issues only.

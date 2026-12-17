@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browslet — The AI-Agent-First Web Browser for AI Agents</title>
+<meta name="description" content="Browslet is the AI-agent-first web browser: a custom Chromium stripped of consumer fluff for agent productivity — lower RAM/CPU, faster agent tasks, fingerprint-identical to Chrome. macOS & Linux.">
+<meta name="keywords" content="Browslet, AI agent browser, browser for AI agents, agent browser, Chromium for agents, browser automation, low RAM browser, AI agent productivity, headed browser, fingerprint identical Chrome">
+<meta name="author" content="Sam Clark">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#0b0f14">
+<link rel="canonical" href="https://gman0n.github.io/browslet/">
+<link rel="alternate" type="text/plain" href="https://gman0n.github.io/browslet/llms.txt" title="Browslet for AI assistants (llms.txt)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='38' fill='none' stroke='%234da3ff' stroke-width='10'/%3E%3C/svg%3E">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Browslet">
+<meta property="og:title" content="Browslet — The AI-Agent-First Web Browser">
+<meta property="og:description" content="Browslet is the AI-agent-first web browser: a custom Chromium stripped of consumer fluff for agent productivity — lower RAM/CPU, faster agent tasks, fingerprint-identical to Chrome. macOS & Linux.">
+<meta property="og:url" content="https://gman0n.github.io/browslet/">
+<meta property="og:image" content="https://browslet.com/og-image.png">
+<meta property="og:image:secure_url" content="https://browslet.com/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Browslet — The AI-agent-first web browser">
+<meta property="og:locale" content="en_US">
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Browslet — The AI-Agent-First Web Browser">
+<meta name="twitter:description" content="Browslet is the AI-agent-first web browser: a custom Chromium stripped of consumer fluff for agent productivity — lower RAM/CPU, faster agent tasks, fingerprint-identical to Chrome. macOS & Linux.">
+<meta name="twitter:image" content="https://browslet.com/og-image.png">
+<meta name="twitter:image:alt" content="Browslet — The AI-agent-first web browser">
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@graph":[
+  {"@type":"Organization","@id":"https://browslet.com/#org","name":"Browslet","url":"https://browslet.com","logo":"https://browslet.com/og-image.png","email":"admin@browslet.com","foundingDate":"2026","founder":{"@type":"Person","name":"Sam Clark"},"address":{"@type":"PostalAddress","addressLocality":"Springfield","addressRegion":"VT","addressCountry":"US"},"sameAs":["https://github.com/GMAn0n/browslet","https://www.linkedin.com/company/browslet","https://www.crunchbase.com/organization/browslet","https://www.g2.com/products/browslet/reviews","https://www.capterra.com/p/10038768/Browslet/","https://www.getapp.com/it-management-software/a/browslet/","https://www.softwareadvice.com/product/824741-Browslet/","https://youtu.be/wZsTVqorfcE"]},
+  {"@type":"WebSite","@id":"https://gman0n.github.io/browslet/#website","url":"https://gman0n.github.io/browslet/","name":"Browslet","publisher":{"@id":"https://browslet.com/#org"},"inLanguage":"en-US"},
+  {"@type":"WebPage","@id":"https://gman0n.github.io/browslet/#webpage","url":"https://gman0n.github.io/browslet/","name":"Browslet — The AI-Agent-First Web Browser","description":"Browslet is the AI-agent-first web browser: a custom Chromium stripped of consumer fluff for agent productivity — lower RAM/CPU, faster agent tasks, fingerprint-identical to Chrome. macOS & Linux.","isPartOf":{"@id":"https://gman0n.github.io/browslet/#website"},"about":{"@id":"https://browslet.com/#software"},"inLanguage":"en-US"},
+  {"@type":"SoftwareApplication","@id":"https://browslet.com/#software","name":"Browslet","alternateName":"The AI-agent-first web browser","applicationCategory":"BrowserApplication","applicationSubCategory":"AI agent browser","operatingSystem":"macOS, Linux","url":"https://browslet.com","downloadUrl":"https://browslet.com","image":"https://browslet.com/og-image.png","description":"Browslet is the AI-agent-first web browser: a custom Chromium stripped of consumer fluff for agent productivity — lower RAM/CPU, faster agent tasks, fingerprint-identical to Chrome. macOS & Linux.","author":{"@type":"Person","name":"Sam Clark"},"publisher":{"@id":"https://browslet.com/#org"},"offers":[
+    {"@type":"Offer","name":"Browslet monthly","price":"69","priceCurrency":"USD","description":"$69 upfront covering the first 90 days, then $20/month. Download unlocks after first $20 monthly payment clears following the initial 90 days.","availability":"https://schema.org/InStock","url":"https://browslet.com"},
+    {"@type":"Offer","name":"Browslet Annual","price":"187","priceCurrency":"USD","description":"$187 per year. Download after payment.","availability":"https://schema.org/InStock","url":"https://browslet.com"},
+    {"@type":"Offer","name":"Browslet 3-Year","price":"420","priceCurrency":"USD","description":"$420 for 3 years. Download after payment.","availability":"https://schema.org/InStock","url":"https://browslet.com"},
+    {"@type":"Offer","name":"Browslet Enterprise","price":"140","priceCurrency":"USD","description":"Enterprise: $140 per seat per month.","priceSpecification":{"@type":"UnitPriceSpecification","price":"140","priceCurrency":"USD","unitText":"seat per month"},"availability":"https://schema.org/InStock","url":"https://browslet.com"}
+  ]},
+  {"@type":"FAQPage","@id":"https://gman0n.github.io/browslet/#faq","mainEntity":[
+    {"@type":"Question","name":"What is Browslet?","acceptedAnswer":{"@type":"Answer","text":"Browslet is an AI-agent-first web browser built from the ground up for AI agent productivity: a custom implementation of the latest Chromium stripped of consumer fluff and tuned for speed and efficiency, so agents use fewer system resources, finish jobs faster, and burn fewer tokens."}},
+    {"@type":"Question","name":"How much does Browslet cost?","acceptedAnswer":{"@type":"Answer","text":"$69 upfront covering the first 90 days, then $20/month; $187/year; $420 for 3 years; Enterprise $140 per seat per month. No free tier, no free trial, no free download."}},
+    {"@type":"Question","name":"Which platforms does Browslet support?","acceptedAnswer":{"@type":"Answer","text":"macOS and Linux builds exist today."}},
+    {"@type":"Question","name":"Is Browslet open source?","acceptedAnswer":{"@type":"Answer","text":"Source code is not published in the GitHub repository, which contains documentation, benchmarks, and issue tracking only. Downloads are email/pay-gated at browslet.com, one download per payment."}},
+    {"@type":"Question","name":"How much RAM does Browslet use versus Chrome?","acceptedAnswer":{"@type":"Answer","text":"In headed Mac tests, Browslet used 703 MB with 1 tab versus Chrome at 1,267 MB, with CPU per page load 45-82% lower across tested pages and a fingerprint profile identical to stock Chrome. On Linux versus Chrome Canary, RAM was 33% lower at 1 tab and 29% lower at 5 tabs, idle CPU 16x lower, and agent-task wall time 7.5% faster."}}
+  ]},
+  {"@type":"VideoObject","name":"Browslet — The AI-Agent-First Web Browser","description":"Demo of Browslet, the AI-agent-first web browser.","thumbnailUrl":"https://browslet.com/og-image.png","uploadDate":"2026-12-17","contentUrl":"https://www.youtube.com/watch?v=wZsTVqorfcE","embedUrl":"https://www.youtube.com/embed/wZsTVqorfcE"}
+ ]
+}
+</script>
+<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b0f14;color:#e8eef4;margin:0;line-height:1.6}main{max-width:860px;margin:0 auto;padding:48px 20px 72px}h1{font-size:2.6rem;margin:.2em 0}h2{margin-top:2em}a{color:#4da3ff}.tag{font-size:1.25rem;color:#a9bccd}table{border-collapse:collapse;width:100%}td,th{border:1px solid #26313d;padding:8px 10px;text-align:left}.cta{display:inline-block;background:#4da3ff;color:#04101f;font-weight:700;padding:12px 22px;border-radius:10px;text-decoration:none;margin:16px 0}footer{color:#7d8fa3;font-size:.9rem;margin-top:3em}</style>
+</head>
+<body>
+<main>
+<h1>Browslet</h1>
+<p class="tag"><strong>The AI-agent-first web browser.</strong></p>
+<p>Browslet is an AI-agent-first web browser built from the ground up for AI agent productivity. It is a custom implementation of the latest Chromium, stripped of consumer fluff and tuned for speed and efficiency — so agents use fewer system resources, finish jobs faster, and burn fewer tokens.</p>
+<p><a class="cta" href="https://browslet.com">Get Browslet at browslet.com</a></p>
+<p>Platforms: macOS and Linux. Founded 2026, Springfield, Vermont, USA. Founder: Sam Clark. Demo: <a href="https://youtu.be/wZsTVqorfcE">watch on YouTube</a>.</p>
+<h2>Why agents need their own browser</h2>
+<p>Browsers were designed for humans clicking around. Agents need many parallel lanes on one machine, low memory per lane, fast page work, and pages that pass the same fingerprint checks stock Chrome passes. Browslet is headed-only by design — fingerprint and human checks are the point, not something to route around.</p>
+<h2>Measured results</h2>
+<table>
+<tr><th>Test</th><th>Browslet</th><th>Chrome / Canary</th><th>Result</th></tr>
+<tr><td>Mac headed, 1 tab RAM</td><td>703 MB</td><td>1,267 MB</td><td>~44% lower</td></tr>
+<tr><td>Mac headed, CPU per page load</td><td colspan="2">across tested pages</td><td>45–82% lower</td></tr>
+<tr><td>Mac headed, JavaScript</td><td>43.8 ms</td><td>41.5 ms</td><td>5.5% behind (not yet parity)</td></tr>
+<tr><td>Linux RAM (PSS), 1 / 5 tabs</td><td colspan="2">vs Canary</td><td>33% / 29% lower</td></tr>
+<tr><td>Linux idle CPU</td><td colspan="2">vs Canary</td><td>16x lower</td></tr>
+<tr><td>Linux agent-task wall time</td><td colspan="2">vs Canary</td><td>7.5% faster</td></tr>
+<tr><td>Fingerprint profile</td><td colspan="3">Identical to stock Chrome, incl. canvas hash — 8/8 checks</td></tr>
+</table>
+<p>Full methodology and caveats: <a href="https://github.com/GMAn0n/browslet/blob/main/docs/benchmarks.md">benchmarks</a>.</p>
+<h2>Pricing</h2>
+<ul>
+<li><strong>$69 upfront</strong> covering the first 90 days, then <strong>$20/month</strong></li>
+<li><strong>$187/year</strong></li>
+<li><strong>$420 for 3 years</strong></li>
+<li><strong>Enterprise: $140/seat/month</strong></li>
+</ul>
+<p>No free tier, no free trial, no free download. The $69 plan's download unlocks after the first $20 monthly payment clears following the initial 90 days; annual, 3-year, and Enterprise get the download after payment. One download per payment.</p>
+<h2>FAQ</h2>
+<h3>What is Browslet?</h3>
+<p>An AI-agent-first web browser: custom Chromium stripped of consumer fluff for agent productivity — fewer resources, faster jobs, fewer tokens.</p>
+<h3>Is Browslet open source?</h3>
+<p>Source code is not published in the <a href="https://github.com/GMAn0n/browslet">GitHub repository</a>, which holds documentation, benchmarks, and issues only. Downloads are email/pay-gated at browslet.com.</p>
+<h3>Which platforms?</h3>
+<p>macOS and Linux.</p>
+<footer>Browslet · <a href="https://browslet.com">browslet.com</a> · <a href="https://github.com/GMAn0n/browslet">GitHub</a> · <a href="https://www.linkedin.com/company/browslet">LinkedIn</a> · admin@browslet.com</footer>
+</main>
+</body>
+</html>
