@@ -33,12 +33,12 @@ Lower memory per lane means more agent lanes per machine.
 
 ## Pricing
 
-- **$69 upfront** covering the first 90 days, then **$20/month**
-- **$187/year**
-- **$420 for 3 years**
-- **Enterprise: $140/seat/month**
+- **$420 upfront** covering the first 3 months (90 days), then **$140/month**
+- **Annual: $1,738**
+- **3-year: $5,150**
+- **Enterprise: $140/seat/month minimum**, scales with usage, minimum 18-month contract paid upfront
 
-No free tier, no free trial, no free download. The $69 plan's download unlocks after the first $20 monthly payment clears following the initial 90 days; annual and 3-year plans get the download after payment. One download per payment.
+No free tier, no free trial, no free download. The $420 plan's download unlocks only after the first $140 monthly payment clears following the initial 90 days; annual, 3-year, and Enterprise plans get the download after payment. One download per payment.
 
 ## Get Browslet
 
