@@ -56,3 +56,4 @@ Bug reports and feature requests are welcome in this repo's Issues. Please inclu
 - Software Advice: https://www.softwareadvice.com/product/824741-Browslet/
 - LinkedIn: https://www.linkedin.com/company/browslet
 - Crunchbase: https://www.crunchbase.com/organization/browslet
+- Web Browser Directory: https://www.webbrowserdirectory.com/browsers/browslet/
